@@ -15,8 +15,12 @@ https://github.com/choapp/GameSaveData/tree/main/MHST2Trial
 #メモ
 
 -体験版はセーブデータが１つしか保持できない
+
 -それとオートセーブのスロットがあるのでそれを含めると２つになる
+
 -バックアップデータを戻す時は既にデータがある場合はバックアップを取っておかないとデータが消える可能性があるので注意(ZIPなどに圧縮しておくこと)
+
 -セーブデータの保管場所はカプコンの公式サイトに記載があるのを参考にすること
 https://www.capcom.co.jp/support/faq/platform_pc_monsterhunter_stories2_0149727.html
+セーブデータの保管場所(C:\Program Files (x86)\Steam\userdata\(ユーザーID)\1277400\remote)※ユーザーIDは当然自分の使っているパソコンのユーザID
 
