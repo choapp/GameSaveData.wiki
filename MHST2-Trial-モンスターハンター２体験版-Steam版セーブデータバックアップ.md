@@ -24,3 +24,4 @@ https://github.com/choapp/GameSaveData/tree/main/MHST2Trial
 https://www.capcom.co.jp/support/faq/platform_pc_monsterhunter_stories2_0149727.html
 セーブデータの保管場所(C:\Program Files (x86)\Steam\userdata\(ユーザーID)\1277400\remote)※ユーザーIDは当然自分の使っているパソコンのユーザID
 
+-製品版にデータを引き継ぐにはSlot1のデータをロードした状態からリオレイアの巣に行ってイベントをクリアした後でデータをセーブする必要がある。セーブすると「続きは製品版で」と出てくるようになれば成功。その後製品版を起動して「体験版から引き継ぐ」を選択すること。（セーブデータが既に埋まっている場合は上書きする必要がある）
