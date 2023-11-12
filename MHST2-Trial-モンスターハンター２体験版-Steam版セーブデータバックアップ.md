@@ -6,6 +6,10 @@
 
 https://store.steampowered.com/app/1412570/
 
+-価格
+
+体験版は無料。製品版はセールがあるのでその時は安い
+
 #ファイル置き場
 
 https://github.com/choapp/GameSaveData/tree/main/MHST2Trial
